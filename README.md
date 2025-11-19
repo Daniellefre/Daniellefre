@@ -1,6 +1,6 @@
-## Hi there 👋
-
-<!--
+## Daniellefre 
+I'm working so hard 
+<!-- I'm currently leaning 
 **Daniellefre/Daniellefre** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 Here are some ideas to get you started:
